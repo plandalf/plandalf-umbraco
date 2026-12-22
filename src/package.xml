@@ -1,0 +1,237 @@
+<umbPackage>
+  <info>
+    <package>
+      <name>Plandalf</name>
+    </package>
+  </info>
+  <DocumentTypes>
+    <DocumentType>
+      <Info>
+        <Name>Plandalf Buy button</Name>
+        <Alias>plandalfBuy</Alias>
+        <Key>b24ea4a7-f624-4f3e-b7c0-8261eff4baab</Key>
+        <Icon>icon-shopping-basket</Icon>
+        <Thumbnail>folder.png</Thumbnail>
+        <Description />
+        <AllowAtRoot>False</AllowAtRoot>
+        <IsElement>True</IsElement>
+        <Variations>Nothing</Variations>
+        <Compositions />
+        <AllowedTemplates />
+        <DefaultTemplate />
+      </Info>
+      <Structure />
+      <GenericProperties>
+        <GenericProperty>
+          <Name>Checkout slug</Name>
+          <Alias>pdSlug</Alias>
+          <Key>1269f435-47fb-4dcf-8035-bae7a3e04660</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>0</SortOrder>
+          <Mandatory>True</Mandatory>
+          <Validation />
+          <Description>Enter the slug from Plandalf.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Button text</Name>
+          <Alias>pdLabel</Alias>
+          <Key>14064eb2-be76-4f2b-a832-5089c89cf462</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>1</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation />
+          <Description>Defaults to Buy now.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Mode</Name>
+          <Alias>pdMode</Alias>
+          <Key>55f54950-1fcf-43c6-bc34-6073e7b188ff</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>2</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation>^(live|test)$</Validation>
+          <Description>live, test. Leave blank for the site default.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Frame</Name>
+          <Alias>pdFrame</Alias>
+          <Key>35c045c6-10ce-412e-98b1-7bb00100e2a4</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>3</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation>^(modal|slideout|bottom|fullscreen)$</Validation>
+          <Description>modal, slideout, bottom, fullscreen. The first value is the default.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Size</Name>
+          <Alias>pdSize</Alias>
+          <Key>6570b50a-83f6-4a2e-b77d-7fc705cdc92a</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>4</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation />
+          <Description>Optional Checkout size.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Apply Deadline timer</Name>
+          <Alias>pdApplyPromo</Alias>
+          <Key>d2db6609-f9a2-4228-b8cc-a12fc122dc6b</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>5</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation />
+          <Description>Optional Deadline timer slug. Use your shop’s host.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>CSS class</Name>
+          <Alias>pdClass</Alias>
+          <Key>78759c30-32a1-4601-8b24-cdaedd330e18</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>6</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation />
+          <Description>Defaults to button.</Description>
+        </GenericProperty>
+      </GenericProperties>
+      <Tabs>
+        <Tab>
+          <Id>1</Id>
+          <Key>5588c841-b6e9-4090-a7d6-a5d35571df07</Key>
+          <Type>Group</Type>
+          <Caption>Plandalf</Caption>
+          <Alias>plandalf</Alias>
+          <SortOrder>0</SortOrder>
+        </Tab>
+      </Tabs>
+    </DocumentType>
+    <DocumentType>
+      <Info>
+        <Name>Plandalf Inline Checkout</Name>
+        <Alias>plandalfCheckout</Alias>
+        <Key>1215fa15-2f7b-44bb-b550-422ad43f363f</Key>
+        <Icon>icon-shopping-basket</Icon>
+        <Thumbnail>folder.png</Thumbnail>
+        <Description />
+        <AllowAtRoot>False</AllowAtRoot>
+        <IsElement>True</IsElement>
+        <Variations>Nothing</Variations>
+        <Compositions />
+        <AllowedTemplates />
+        <DefaultTemplate />
+      </Info>
+      <Structure />
+      <GenericProperties>
+        <GenericProperty>
+          <Name>Checkout slug</Name>
+          <Alias>pdSlug</Alias>
+          <Key>87b94c29-8f43-4a29-9e6a-b34446fba387</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>0</SortOrder>
+          <Mandatory>True</Mandatory>
+          <Validation />
+          <Description>Enter the slug from Plandalf.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Mode</Name>
+          <Alias>pdMode</Alias>
+          <Key>f30df213-8f5e-4965-87be-50ff55a6d79b</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>1</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation>^(live|test)$</Validation>
+          <Description>live, test. Leave blank for the site default.</Description>
+        </GenericProperty>
+      </GenericProperties>
+      <Tabs>
+        <Tab>
+          <Id>1</Id>
+          <Key>8a3bbfe8-a2d4-49a6-a4ec-02d0a4c2f575</Key>
+          <Type>Group</Type>
+          <Caption>Plandalf</Caption>
+          <Alias>plandalf</Alias>
+          <SortOrder>0</SortOrder>
+        </Tab>
+      </Tabs>
+    </DocumentType>
+    <DocumentType>
+      <Info>
+        <Name>Plandalf Deadline timer</Name>
+        <Alias>plandalfTimer</Alias>
+        <Key>19dbc821-5b80-4981-bcf1-057f31905ead</Key>
+        <Icon>icon-shopping-basket</Icon>
+        <Thumbnail>folder.png</Thumbnail>
+        <Description />
+        <AllowAtRoot>False</AllowAtRoot>
+        <IsElement>True</IsElement>
+        <Variations>Nothing</Variations>
+        <Compositions />
+        <AllowedTemplates />
+        <DefaultTemplate />
+      </Info>
+      <Structure />
+      <GenericProperties>
+        <GenericProperty>
+          <Name>Deadline timer slug</Name>
+          <Alias>pdSlug</Alias>
+          <Key>abfc22c7-cccc-43a4-a413-85d7fa0f45ad</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>0</SortOrder>
+          <Mandatory>True</Mandatory>
+          <Validation />
+          <Description>Deadline timers need your shop’s own host in Plandalf:Host.</Description>
+        </GenericProperty>
+        <GenericProperty>
+          <Name>Frame</Name>
+          <Alias>pdFrame</Alias>
+          <Key>d3dd44f5-afdd-435f-8db0-dfeb4371c040</Key>
+          <Type>Umbraco.TextBox</Type>
+          <Definition>0cc0eba1-9960-42c9-bf9b-60e150b429ae</Definition>
+          <Tab Alias="plandalf">Plandalf</Tab>
+          <SortOrder>1</SortOrder>
+          <Mandatory>False</Mandatory>
+          <Validation>^(inline|bar|banner)$</Validation>
+          <Description>inline, bar, banner. The first value is the default.</Description>
+        </GenericProperty>
+      </GenericProperties>
+      <Tabs>
+        <Tab>
+          <Id>1</Id>
+          <Key>d820d14f-d2d6-4f74-8984-1155d75b9ed6</Key>
+          <Type>Group</Type>
+          <Caption>Plandalf</Caption>
+          <Alias>plandalf</Alias>
+          <SortOrder>0</SortOrder>
+        </Tab>
+      </Tabs>
+    </DocumentType>
+  </DocumentTypes>
+  <MediaTypes />
+  <Templates />
+  <Stylesheets />
+  <Scripts />
+  <PartialViews />
+  <DictionaryItems />
+  <Languages />
+  <DataTypes />
+  <MediaItems />
+</umbPackage>

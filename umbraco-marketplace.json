@@ -1,0 +1,7 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Plandalf for Umbraco",
+  "Category": "Commerce",
+  "Tags": ["Checkouts", "Deadline timers", "Plandalf"],
+  "Description": "Add a Buy button, inline Checkout or Deadline timer to a Block List or Razor view. The seller needs a Plandalf account. The browser loads a script from Plandalf on pages with an element or on every page if you choose. Free for your first $2k in sales."
+}

@@ -1,0 +1,10 @@
+@using Umbraco.Extensions
+@model Umbraco.Cms.Core.Models.Blocks.BlockListItem
+@addTagHelper *, Plandalf.Umbraco
+<plandalf-buy slug="@(Model.Content.GetProperty("pdSlug")?.GetValue()?.ToString())"
+    label="@(Model.Content.GetProperty("pdLabel")?.GetValue()?.ToString())"
+    mode="@(Model.Content.GetProperty("pdMode")?.GetValue()?.ToString())"
+    frame="@(Model.Content.GetProperty("pdFrame")?.GetValue()?.ToString())"
+    size="@(Model.Content.GetProperty("pdSize")?.GetValue()?.ToString())"
+    apply-promo="@(Model.Content.GetProperty("pdApplyPromo")?.GetValue()?.ToString())"
+    class="@(Model.Content.GetProperty("pdClass")?.GetValue()?.ToString())" />

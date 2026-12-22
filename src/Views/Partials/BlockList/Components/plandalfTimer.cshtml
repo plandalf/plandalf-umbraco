@@ -1,0 +1,5 @@
+@using Umbraco.Extensions
+@model Umbraco.Cms.Core.Models.Blocks.BlockListItem
+@addTagHelper *, Plandalf.Umbraco
+<plandalf-timer slug="@(Model.Content.GetProperty("pdSlug")?.GetValue()?.ToString())"
+    frame="@(Model.Content.GetProperty("pdFrame")?.GetValue()?.ToString())" />
